@@ -4,3 +4,5 @@ github.com/go-ruby-prime/prime v0.0.0-20260717072153-520610c103fc h1:n6D8+mmjw0d
 github.com/go-ruby-prime/prime v0.0.0-20260717072153-520610c103fc/go.mod h1:dG/91hk8HlQ6YAdD64xiMFHTTmXjTWtapKWoG9JtcRA=
 github.com/go-ruby-prime/prime v0.0.0-20260916100658-bce9183a6c57 h1:0REvk8nHvMGXavBnIoGfj5L/Fj55Dg/FCrMi57GgZPo=
 github.com/go-ruby-prime/prime v0.0.0-20260916100658-bce9183a6c57/go.mod h1:dG/91hk8HlQ6YAdD64xiMFHTTmXjTWtapKWoG9JtcRA=
+github.com/go-ruby-prime/prime v0.0.0-20261210204709-53abffb77c0d h1:SLfBxNu95pIYz6GaRt7QaqiZRr4mB66kA5tcHminGQw=
+github.com/go-ruby-prime/prime v0.0.0-20261210204709-53abffb77c0d/go.mod h1:IPOtU2lbKoIGVRhkZKwY75ag0jNVdsqTqXUJ5v9LuKs=
